@@ -1,0 +1,17 @@
+# Compiled programs and libraries
+*.exe
+*.dll
+*.o
+*.obj
+*.a
+
+# Fortran module files
+*.mod
+
+# COBOL compiler listings
+*.lst
+
+# Editor files
+.vs/
+.vscode/
+build/
