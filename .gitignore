@@ -15,3 +15,5 @@
 .vs/
 .vscode/
 build/
+data/requests.dat
+data/results.dat

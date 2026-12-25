@@ -13,6 +13,7 @@ C       ORBITAL CALCULATOR
         CLOSE(10)
         IF (ALT .LE. 0.0D0) THEN
             WRITE(*,*) 'INVALID INPUT'
+            STOP
         END IF
         PRD = 2 * PI * SQRT((RE + ALT)**3 / MU)
         VEL = SQRT(MU / (RE + ALT))
