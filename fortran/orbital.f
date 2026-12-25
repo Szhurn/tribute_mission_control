@@ -21,6 +21,10 @@ C       ORBITAL CALCULATOR
         WRITE(*,110) VEL
 100     FORMAT(' PRD(SEC) = ', F14.4)
 110     FORMAT(' VEL (KM/SEC) = ', F14.4)
+        OPEN(UNIT=11, FILE='data/results.dat', STATUS='UNKNOWN')
+        WRITE(11,300) NUM, PRD, VEL
+300     FORMAT('ORBA', I4.4 '0000', F10.2, F8.3)
+        CLOSE(11)
         STOP
 20          WRITE(*,*) 'INVALID CHARACTERS'
         END
